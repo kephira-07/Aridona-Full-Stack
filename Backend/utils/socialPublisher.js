@@ -24,28 +24,20 @@ const buildHashtags = (tags = []) => {
 };
 
 /**
- * Construit la légende complète pour Instagram
- * (Sur Instagram les URLs ne sont pas cliquables dans les légendes : on utilise
- * la mention cliquable @aridonabijoux qui renvoie en 1 clic vers le lien en bio)
+ * Construit une légende courte pour Instagram : uniquement le nom du bijou,
+ * les 3 moyens directs de commander (DM Instagram, WhatsApp ou site web) et 5 hashtags.
  */
 export const buildInstagramCaption = (produit) => {
-  const prixFormate = Number(produit.prix || 0).toLocaleString('fr-FR');
-  const hashtags = buildHashtags(produit.tags);
-  const couleurs = Array.isArray(produit.couleurs) && produit.couleurs.length > 0
-    ? `• Couleur(s) : ${produit.couleurs.join(', ')}\n`
-    : '';
+  const hashtags = buildHashtags(produit.tags).split(' ').slice(0, 5).join(' ');
+  const nom = String(produit.nom || '').trim();
 
   return [
-    `NOUVEAUTÉ — ${produit.nom}`,
+    nom,
     '',
-    produit.description,
-    '',
-    `• Matière : ${produit.matiere || 'Acier Inoxydable 316L (Résiste à l’eau & Hypoallergénique)'}`,
-    `${couleurs}• Prix : ${prixFormate} FCFA`,
-    '',
-    'COMMENT COMMANDER FACILEMENT :',
-    `1. Cliquez sur @aridonabijoux puis sur le lien aridona.store dans notre bio et recherchez « ${produit.nom} » dans la barre de recherche.`,
-    '2. Ou envoyez simplement la capture d’écran de ce bijou sur WhatsApp au +228 72 65 64 85 (ou ici en message privé).',
+    'Intéressé(e) ?',
+    '• Message privé directement ici sur Instagram',
+    '• WhatsApp : +228 72 65 64 85',
+    '• Site web : aridona.store (lien en bio @aridonabijoux)',
     '',
     hashtags,
   ].join('\n');

@@ -681,7 +681,7 @@ const ShopContextProvider = (props) => {
       message += `\n*Réduction (-${Math.round(tauxReduction * 100)}%) :* -${reduction.toLocaleString('fr-FR')} ${monnaie}`;
     }
     message += `\n*TOTAL À PAYER : ${totalFinal.toLocaleString('fr-FR')} ${monnaie}*\n\n`;
-    message += `Je vous indique mon quartier de livraison et mon mode de règlement (Espèces ou Mobile Money) ici sur WhatsApp.`;
+    message += `Je vous indique ma ville / adresse de livraison et mon mode de règlement ici sur WhatsApp.`;
 
     const whatsappUrl = `https://wa.me/${numero}?text=${encodeURIComponent(message)}`;
 

@@ -16,46 +16,46 @@ import { Helmet } from 'react-helmet-async';
 // positionnement sur les recherches géolocalisées, en plus du nom de la catégorie.
 const SEO_TEXTS = {
     default: {
-        title: "Acheter des Bijoux en Ligne au Togo — Acier Inoxydable 316L",
-        description: "Boutique de vente de bijoux en ligne à Lomé, Togo : achetez vos bagues, colliers, bracelets et boucles en acier inoxydable 316L qui ne noircissent pas et résistent à l'eau."
+        title: "Bijoux en Acier Inoxydable 316L — Depuis le Togo, Expédiés Partout",
+        description: "Boutique togolaise de bijoux en ligne basée à Lomé : bagues, colliers, bracelets et boucles en acier inoxydable 316L waterproof qui ne noircissent pas. Expédition partout dans le monde."
     },
     bague: {
-        title: "Acheter des Bagues en Acier Inoxydable à Lomé, Togo",
-        description: "Ajustables, dorées ou argentées : achetez vos bagues en acier inoxydable au Togo. Elles se portent sous la douche et tous les jours sans jamais noircir votre doigt. Livrées à Lomé et au Togo."
+        title: "Bagues en Acier Inoxydable — Maison Aridona (Togo & International)",
+        description: "Ajustables, dorées ou argentées : bagues en acier inoxydable proposées depuis Lomé (Togo). Se portent sous la douche tous les jours sans noircir. Expédiées depuis le Togo, partout dans le monde."
     },
     collier: {
-        title: "Acheter des Colliers & Ras de Cou en Acier Inoxydable au Togo",
-        description: "Vente de colliers, ras de cou, chaînes fines et pendentifs en acier inoxydable waterproof à Lomé, Togo : sublimez votre décolleté sans jamais ternir, même au contact de l'eau."
+        title: "Colliers & Ras de Cou en Acier Inoxydable — Togo & International",
+        description: "Colliers, ras de cou, chaînes fines et pendentifs en acier inoxydable waterproof proposés depuis Lomé, Togo : sublimez votre décolleté sans jamais ternir. Expédiés partout dans le monde."
     },
     bracelet: {
-        title: "Acheter des Bracelets & Joncs en Acier Inoxydable au Togo",
-        description: "Joncs rigides, chaînettes dorées, maillons tendance : achetez vos bracelets en acier inoxydable à Lomé, Togo. Ils résistent à l'eau et au quotidien le plus chargé."
+        title: "Bracelets & Joncs en Acier Inoxydable — Togo & International",
+        description: "Joncs rigides, chaînettes dorées, maillons tendance en acier inoxydable depuis Lomé, Togo : résistent à l'eau et au quotidien le plus chargé. Expédiés partout dans le monde."
     },
     boucle: {
-        title: "Acheter des Boucles d'Oreilles en Acier Inoxydable au Togo",
-        description: "Créoles, puces ou pendantes en acier inoxydable vendues en ligne à Lomé, Togo : légères et douces même pour les oreilles sensibles — sans nickel, sans irritation."
+        title: "Boucles d'Oreilles en Acier Inoxydable — Togo & International",
+        description: "Créoles, puces ou pendantes en acier inoxydable proposées en ligne depuis Lomé, Togo : légères et douces sans nickel, sans irritation. Expédiées partout dans le monde."
     },
     braceletDeBras: {
         title: "Bracelets de Bras en Acier Inoxydable",
-        description: "Pour un look audacieux qui dure : nos bracelets de bras en acier inoxydable résistent à l'eau et ne perdent jamais leur éclat. Livrés à Lomé, Togo."
+        description: "Pour un look audacieux qui dure : nos bracelets de bras en acier inoxydable résistent à l'eau et ne perdent jamais leur éclat. Expédiés depuis le Togo, partout dans le monde."
     },
     ceintureChaine: {
         title: "Ceintures Chaîne en Acier Inoxydable",
-        description: "L'accessoire qui sublime chaque silhouette : nos ceintures chaîne en acier inoxydable sont résistantes, durables et ne ternissent jamais. Livrées à Lomé, Togo."
+        description: "L'accessoire qui sublime chaque silhouette : nos ceintures chaîne en acier inoxydable sont résistantes, durables et ne ternissent jamais. Expédiées depuis le Togo, partout dans le monde."
     },
     chainedelunnette: {
         title: "Chaînes de Lunettes en Acier Inoxydable",
-        description: "Élégantes et increvables : nos chaînes de lunettes en acier inoxydable résistent à l'eau et accompagnent vos lunettes partout, tous les jours. Livrées à Lomé, Togo."
+        description: "Élégantes et increvables : nos chaînes de lunettes en acier inoxydable résistent à l'eau et accompagnent vos lunettes partout, tous les jours. Expédiées depuis le Togo, partout dans le monde."
     },
     parure: {
         title: "Parures & Ensembles de Bijoux en Acier Inoxydable",
-        description: "Collier, bague, bracelet et boucles assortis : nos parures en acier inoxydable waterproof composent une tenue complète, prête à offrir. Livrées à Lomé, Togo."
+        description: "Collier, bague, bracelet et boucles assortis : nos parures en acier inoxydable waterproof composent une tenue complète, prête à offrir. Expédiées depuis le Togo, partout dans le monde."
     }
 };
 
 // Rappel de livraison partagé par toutes les pages catégorie — évite de répéter la même
 // information dans les 8 descriptions (déjà proches de la limite recommandée pour le SEO).
-const LIVRAISON_INFO = "Livraison rapide, à Lomé et partout au Togo.";
+const LIVRAISON_INFO = "Maison basée à Lomé (Togo) — Livraison rapide au Togo et expédition partout dans le monde.";
 
 const Collection = () => {
     const { produits, recherche, isProductsLoading } = useContext(ShopContext);
@@ -203,7 +203,7 @@ const Collection = () => {
             if (currentCatObj?.nom) {
                 return {
                     title: `${currentCatObj.nom} en Acier Inoxydable`,
-                    description: `Découvrez notre gamme de ${currentCatObj.nom.toLowerCase()} en acier inoxydable, vendue à Lomé, Togo. Des bijoux waterproof, résistants et hypoallergéniques pensés pour durer.`
+                    description: `Découvrez notre gamme de ${currentCatObj.nom.toLowerCase()} en acier inoxydable, proposée depuis Lomé (Togo) avec expédition partout dans le monde. Des bijoux waterproof, résistants et hypoallergéniques pensés pour durer.`
                 };
             }
         }

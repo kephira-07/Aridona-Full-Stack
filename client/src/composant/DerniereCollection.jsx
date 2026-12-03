@@ -24,7 +24,7 @@ const DerniereCollection = () => {
         <Titre text1='Nouveautés' text2='Dernière collection' />
         
         <p className='max-w-2xl mx-auto text-xs sm:text-sm font-dmsans text-stone-600 mt-2 leading-relaxed'>
-          Les toutes dernières pièces arrivées en boutique, en <strong className='font-medium text-stone-800'>acier inoxydable 316L</strong> — à découvrir avant qu'elles ne partent. <strong className='font-medium text-amber-700'>Livraison rapide, à Lomé et partout au Togo.</strong>
+          Les toutes dernières pièces arrivées en boutique, en <strong className='font-medium text-stone-800'>acier inoxydable 316L</strong> — à découvrir avant qu'elles ne partent. <strong className='font-medium text-amber-700'>Livraison rapide au Togo et expédition partout dans le monde.</strong>
         </p>
       </div>
 

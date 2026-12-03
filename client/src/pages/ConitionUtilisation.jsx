@@ -84,7 +84,10 @@ const articles = [
       <p>
         Les livraisons sont effectuées à l'adresse communiquée par le Client lors de la
         confirmation de commande. À Lomé, le délai habituel est de 24 à 48 heures ; dans les
-        autres villes du Togo, il est de 2 à 5 jours ouvrés. Ces délais sont donnés à titre
+        autres villes du Togo, il est de 2 à 5 jours ouvrés. Pour les commandes hors du Togo
+        (Afrique de l'Ouest et international), l'expédition est assurée partout dans le monde
+        via nos partenaires transporteurs ; les délais et frais éventuels sont précisés et
+        validés avec le Client sur WhatsApp avant envoi. Ces délais sont donnés à titre
         indicatif et dépendent du prestataire de messagerie. Aridona Bijoux ne saurait être
         tenu responsable d'un retard imputable à un tiers transporteur ou à une adresse
         erronée fournie par le Client.

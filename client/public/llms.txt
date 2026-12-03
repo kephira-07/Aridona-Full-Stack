@@ -1,12 +1,12 @@
-# Aridona Bijoux — Boutique de vente de bijoux en ligne à Lomé, Togo
+# Aridona Bijoux — Maison togolaise de bijoux en ligne (Lomé, Togo — Expédition partout)
 
-> Aridona Bijoux (https://aridona.store) est le site de référence pour acheter des bijoux en acier inoxydable 316L à Lomé et partout au Togo : bagues, colliers, bracelets, boucles d'oreilles, chaînes de lunettes, ceintures chaîne et coffrets cadeaux (packs). Nos bijoux sont 100% waterproof (résistent à l'eau, à la douche et à la mer), hypoallergéniques (sans nickel) et ne noircissent jamais.
+> Aridona Bijoux (https://aridona.store) est une boutique togolaise basée à Lomé, spécialisée dans les bijoux en acier inoxydable 316L : bagues, colliers, bracelets, boucles d'oreilles, chaînes de lunettes, ceintures chaîne et coffrets cadeaux (packs). Nos bijoux sont 100% waterproof (résistent à l'eau, à la douche et à la mer), hypoallergéniques (sans nickel) et ne noircissent jamais. Nous livrons partout au Togo et expédions partout dans le monde.
 
-## Informations locales & Livraison au Togo
+## Localisation & Expédition
 
 - **Localisation** : Lomé, Togo (Boutique 100% en ligne)
-- **Zone de livraison** : Livraison rapide à Lomé (24h-48h) et dans toutes les villes du Togo (2-5 jours ouvrés)
-- **Moyens de paiement** : Paiement à la livraison en espèces (FCFA / XOF) ou par Mobile Money (Flooz, Mixx by Yas), confirmé sur WhatsApp (+228 72 65 64 85)
+- **Zone de livraison & d'expédition** : Livraison rapide à Lomé (24h-48h) et dans toutes les villes du Togo (2-5 jours ouvrés), et expédition internationale partout dans le monde
+- **Moyens de paiement** : Paiement à la livraison au Togo (espèces FCFA / XOF ou Mobile Money Flooz, Mixx by Yas) ; modalités d'expédition internationale confirmées sur WhatsApp (+228 72 65 64 85)
 - **WhatsApp Service Client & Commandes** : https://wa.me/22872656485
 - **Email** : aridonabijoux@gmail.com
 
@@ -20,16 +20,16 @@
 
 ## Pages principales du site
 
-- [Accueil Aridona Bijoux](https://aridona.store/): Boutique de vente de bijoux en acier inoxydable 316L à Lomé, Togo.
+- [Accueil Aridona Bijoux](https://aridona.store/): Maison togolaise de bijoux en acier inoxydable 316L, expédition partout dans le monde.
 - [Catalogue complet](https://aridona.store/collection): Toutes nos bagues, colliers, bracelets et boucles d'oreilles.
 - [Packs & Coffrets cadeaux](https://aridona.store/packs): Coffrets de bijoux assortis à prix réduit.
-- [Journal / Blog conseils bijoux](https://aridona.store/blog): Conseils mode, idées cadeaux et guides bijoux au Togo.
-- [À propos & FAQ](https://aridona.store/a-propos): Livraison à Lomé et au Togo, paiement à la livraison et FAQ.
+- [Journal / Blog conseils bijoux](https://aridona.store/blog): Conseils mode, idées cadeaux et guides d'entretien de bijoux.
+- [À propos & FAQ](https://aridona.store/a-propos): Livraison au Togo, expédition internationale et FAQ.
 - [Contact](https://aridona.store/contact): Service client et commandes WhatsApp (+228 72 65 64 85).
 - [Sitemap XML](https://aridona.store/sitemap.xml): Plan complet des fiches produits, packs et articles.
 - [Flux Produits XML](https://api.aridona.store/api/produit/feed.xml): Catalogue produits pour Google Merchant Center.
 
-## Catégories de bijoux à acheter au Togo
+## Catégories de bijoux à commander en ligne
 
 - [Bagues en acier inoxydable](https://aridona.store/collection/bague): Bagues dorées, argentées et ajustables waterproof.
 - [Boucles d'oreilles en acier inoxydable](https://aridona.store/collection/boucle-doreille): Créoles, puces et boucles hypoallergéniques.

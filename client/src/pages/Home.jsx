@@ -11,11 +11,11 @@ export default function Home() {
   return (
     <div>
       <Helmet>
-        <title>Aridona Bijoux | Boutique de Vente de Bijoux en Ligne à Lomé, Togo</title>
-        <meta name="description" content="Acheter vos bijoux au Togo sur Aridona Bijoux : boutique de vente en ligne de bagues, colliers, bracelets et packs cadeaux en acier inoxydable 316L waterproof. Livraison rapide à Lomé et partout au Togo." />
+        <title>Aridona Bijoux | Boutique de Bijoux en Acier Inoxydable — Togo &amp; International</title>
+        <meta name="description" content="Basée à Lomé (Togo), Aridona Bijoux propose bagues, colliers, bracelets et packs cadeaux en acier inoxydable 316L waterproof. Livraison rapide au Togo et expédition partout dans le monde." />
         <link rel="canonical" href="https://aridona.store/" />
-        <meta property="og:title" content="Aridona Bijoux | Boutique de Vente de Bijoux en Ligne à Lomé, Togo" />
-        <meta property="og:description" content="Acheter vos bijoux en ligne au Togo : bagues, colliers, bracelets et coffrets en acier inoxydable 316L waterproof et sans nickel. Livraison rapide à Lomé et partout au Togo." />
+        <meta property="og:title" content="Aridona Bijoux | Boutique de Bijoux en Acier Inoxydable — Togo &amp; International" />
+        <meta property="og:description" content="Basée à Lomé (Togo), Aridona Bijoux sélectionne des bagues, colliers, bracelets et coffrets en acier inoxydable 316L waterproof et sans nickel. Livraison rapide au Togo et expédition partout dans le monde." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://aridona.store/" />
       </Helmet>

@@ -5,6 +5,7 @@ import axios from 'axios';
 import { Helmet } from 'react-helmet-async';
 import { ShopContext } from '../context/ShopContext';
 import BoutonRetour from '../composant/BoutonRetour';
+import BoutonPartage from '../composant/BoutonPartage';
 import { DEFAULT_SHIPPING_DETAILS, DEFAULT_RETURN_POLICY } from '../utils/productSchema';
 
 const getImageUrl = (image) => {
@@ -41,7 +42,7 @@ export default function PackDetail() {
     '@type': 'Product',
     name: pack.nom,
     description: (pack.description && pack.description.trim())
-      || `${pack.nom} : coffret de bijoux en acier inoxydable 316L, waterproof et hypoallergénique. Livraison à Lomé et partout au Togo.`,
+      || `${pack.nom} : coffret de bijoux en acier inoxydable 316L, waterproof et hypoallergénique. Livraison au Togo et expédition partout dans le monde.`,
     sku: String(pack._id || pack.slug || ''),
     mpn: String(pack._id || pack.slug || ''),
     brand: {
@@ -99,20 +100,31 @@ export default function PackDetail() {
         <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
           
           {/* Grille des visuels des produits du pack (7 colonnes) */}
-          <div className="lg:col-span-7 grid grid-cols-2 gap-3 overflow-hidden  bg-white p-4 border border-stone-200/80 shadow-sm">
-            {pack.produits.map(({ produit }, index) => (
-              <Link 
-                key={produit._id} 
-                to={`/produit/${produit.slug}`} 
-                className={`group overflow-hidden  bg-stone-100 aspect-square ${index === 0 && pack.produits.length === 3 ? 'col-span-2 aspect-video' : ''}`}
-              >
-                <img 
-                  src={getImageUrl(produit.image)} 
-                  alt={produit.nom} 
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" 
-                />
-              </Link>
-            ))}
+          <div className="lg:col-span-7 relative">
+            <div className="grid grid-cols-2 gap-3 overflow-hidden bg-white p-4 border border-stone-200/80 shadow-sm">
+              {pack.produits.map(({ produit }, index) => (
+                <Link 
+                  key={produit._id} 
+                  to={`/produit/${produit.slug}`} 
+                  className={`group overflow-hidden  bg-stone-100 aspect-square ${index === 0 && pack.produits.length === 3 ? 'col-span-2 aspect-video' : ''}`}
+                >
+                  <img 
+                    src={getImageUrl(produit.image)} 
+                    alt={produit.nom} 
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" 
+                  />
+                </Link>
+              ))}
+            </div>
+            <div className="absolute top-6 right-6 z-20">
+              <BoutonPartage
+                variant="floating"
+                title={pack.nom}
+                price={pack.prix}
+                typeLabel="pack"
+                itemKey={slug}
+              />
+            </div>
           </div>
 
           {/* Informations et passage de commande (5 colonnes) */}
@@ -151,6 +163,15 @@ export default function PackDetail() {
                 <ShoppingBag size={16} /> Ajouter au panier
               </button>
             </div>
+
+            <BoutonPartage
+              variant="full"
+              title={pack.nom}
+              price={pack.prix}
+              typeLabel="pack"
+              itemKey={slug}
+              className="mt-3 rounded-full"
+            />
 
             <p className="mt-4 flex items-center gap-1.5 text-xs text-stone-500">
               <CheckCircle2 size={50} className="text-emerald-700" /> Commande enregistrée puis confirmée avec Aridona sur WhatsApp.

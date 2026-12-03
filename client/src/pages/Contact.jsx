@@ -49,7 +49,7 @@ const Contact = () => {
     <div className="bg-white min-h-screen py-16 px-4 sm:px-6 md:px-12 font-sans">
       <Helmet>
         <title>Contact | ARIDONA Bijoux</title>
-        <meta name="description" content="Contactez Aridona Bijoux pour toute question sur une pièce, une commande ou le suivi de votre livraison à Lomé et partout au Togo." />
+        <meta name="description" content="Contactez Aridona Bijoux pour toute question sur une pièce, une commande ou le suivi de votre livraison au Togo ou à l'international." />
         <link rel="canonical" href="https://aridona.store/contact" />
       </Helmet>
       <div className="max-w-6xl mx-auto space-y-12">
@@ -81,7 +81,7 @@ const Contact = () => {
                 <div>
                   <h3 className="font-medium text-stone-800 text-xs uppercase tracking-wider">Basée à</h3>
                   <p className="text-stone-500 text-xs mt-1 leading-relaxed">
-                    Lomé, Togo — vente en ligne uniquement
+                    Lomé, Togo — boutique en ligne, expédition partout
                   </p>
                 </div>
               </div>

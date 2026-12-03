@@ -41,7 +41,7 @@ const analyzeProductImage = async (req, res) => {
     const dataUrl = `data:${validMime};base64,${cleanBase64}`;
 
     const prompt = [
-      "Tu es un expert en e-commerce de bijoux en acier inoxydable pour Aridona Bijoux (boutique en ligne à Lomé, Togo).",
+      "Tu es un expert en e-commerce de bijoux en acier inoxydable pour Aridona Bijoux (maison togolaise de bijoux en ligne basée à Lomé, livrant au Togo et expédiant partout dans le monde).",
       "Analyse l'image de ce bijou et génère une fiche produit au format JSON strict (sans aucun texte autour, sans balises markdown).",
       "Le JSON doit contenir exactement ces clés :",
       '- "nom": Un titre élégant et vendeur en français.',
@@ -187,8 +187,8 @@ const getPublicIdFromUrl = (url) => {
     const after = url.split('/upload/')[1];
     if (!after) return null;
     const parts = after.split('/');
-    if (/^v\d+$/.test(parts[0])) parts.shift();      
-    return parts.join('/').replace(/\.[^.]+$/, '');  
+    if (/^v\d+$/.test(parts[0])) parts.shift();
+    return parts.join('/').replace(/\.[^.]+$/, '');
   } catch {
     return null;
   }
@@ -524,8 +524,8 @@ const searchProduits = async (req, res) => {
       { $text: { $search: query } },
       { score: { $meta: "textScore" } }
     )
-    .populate("categorie")
-    .sort({ score: { $meta: "textScore" } });
+      .populate("categorie")
+      .sort({ score: { $meta: "textScore" } });
 
     return res.status(200).json({ success: true, produits: resultats });
   } catch (error) {
@@ -557,8 +557,8 @@ const changerStatutStock = async (req, res) => {
       return res.status(404).json({ success: false, message: "Produit introuvable" });
     }
 
-    return res.status(200).json({ 
-      success: true, 
+    return res.status(200).json({
+      success: true,
       message: enStock ? "Produit marqué en stock" : "Produit marqué en rupture",
       produit
     });

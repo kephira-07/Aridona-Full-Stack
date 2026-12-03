@@ -30,7 +30,7 @@ const MeilleurVente = () => {
             <Titre text1='Nos Succès' text2='Meilleures Ventes' />
             
             <p className='max-w-2xl mx-auto text-xs sm:text-sm font-dmsans text-stone-600 mt-2 leading-relaxed'>
-              Les bijoux que nos clientes recommandent le plus, en <strong className='font-medium text-stone-800'>acier inoxydable 316L</strong>. Faites confiance au choix du plus grand nombre. <strong className='font-medium text-amber-700'>Livraison rapide, à Lomé et partout au Togo.</strong>
+              Les bijoux que nos clientes recommandent le plus, en <strong className='font-medium text-stone-800'>acier inoxydable 316L</strong>. Faites confiance au choix du plus grand nombre. <strong className='font-medium text-amber-700'>Livraison rapide au Togo et expédition partout dans le monde.</strong>
             </p>
         </div>
         

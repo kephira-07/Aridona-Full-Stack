@@ -17,7 +17,7 @@ export default function APropos() {
 
   const NUMERO_WHATSAPP = whatsappNum || "22872656485";
   const EMAIL_CONTACT = "aridonabijoux@gmail.com";
-  const ADRESSE = "Lomé, Togo (livraison à Lomé et partout au Togo)";
+  const ADRESSE = "Lomé, Togo (livraison au Togo & expédition partout dans le monde)";
 
   const [formData, setFormData] = useState({ nom: '', email: '', sujet: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
@@ -54,20 +54,20 @@ export default function APropos() {
       r: "Absolument. Nos pièces sont en acier inoxydable 316L de grade médical, plaquées sous vide (PVD) à l'or fin. Elles ne rouillent pas, ne verdissent pas la peau et résistent à l'eau douce, à l'eau de mer, ainsi qu'aux parfums."
     },
     {
-      q: "Quels sont les délais de livraison à Lomé et dans le reste du Togo ?",
-      r: "À Lomé, comptez entre 24h et 48h selon votre quartier. Dans les autres villes du Togo, la livraison prend généralement entre 2 et 5 jours ouvrés. Vous êtes tenue informée à chaque étape directement sur WhatsApp."
+      q: "Quels sont les délais de livraison au Togo et à l'international ?",
+      r: "À Lomé, comptez entre 24h et 48h selon votre quartier. Dans les autres villes du Togo, la livraison prend généralement entre 2 et 5 jours ouvrés. Pour l'étranger (Afrique de l'Ouest, Europe et reste du monde), nous expédions partout via transporteur sécurisé : le délai et les frais d'expédition vous sont confirmés sur WhatsApp avant validation."
     },
     {
       q: "Comment se passe le paiement de ma commande ?",
-      r: "Aridona ne prend aucun paiement en ligne. Vous composez votre sélection sur le site, puis confirmez votre commande sur WhatsApp : le règlement se fait à la livraison, en espèces ou par Mobile Money."
+      r: "Vous composez votre sélection sur le site puis confirmez votre commande sur WhatsApp. Au Togo, le règlement se fait à la livraison (espèces ou Mobile Money). Pour les expéditions internationales, les modalités de règlement (Mobile Money ou transfert) sont confirmées directement avec vous sur WhatsApp."
     },
     {
       q: "Proposez-vous un emballage cadeau ?",
       r: "Chaque commande Aridona est expédiée dans une pochette écrin protectrice signée, prête à être offerte ou à conserver vos parures à l'abri."
     },
     {
-      q: "Où commander les bijoux Aridona au Togo ?",
-      r: "Toutes nos collections (bagues, colliers, bracelets, boucles d'oreilles et packs cadeaux) sont disponibles directement en ligne sur aridona.store avec livraison à Lomé et partout au Togo."
+      q: "Où commander les bijoux Aridona ?",
+      r: "Toutes nos collections (bagues, colliers, bracelets, boucles d'oreilles et packs cadeaux) sont disponibles en ligne sur aridona.store depuis le Togo, avec livraison au Togo et expédition partout dans le monde."
     },
     {
       q: "Y a-t-il une réduction sur les commandes ?",
@@ -79,10 +79,10 @@ export default function APropos() {
     <div className="bg-[#FAF8F5] text-stone-800 min-h-screen pt-8 pb-28 font-sans selection:bg-amber-100 selection:text-amber-900">
       
       <Helmet>
-        <title>Aridona Bijoux | Boutique de Vente de Bijoux en Ligne à Lomé, Togo</title>
+        <title>Aridona Bijoux | Maison Togolaise de Bijoux en Ligne — Expédition Partout</title>
         <meta
           name="description"
-          content="Où acheter des bijoux en acier inoxydable au Togo ? Aridona Bijoux est votre site de vente de bijoux en ligne à Lomé : bagues, colliers, bracelets waterproof. Livraison rapide à Lomé et partout au Togo."
+          content="Maison togolaise basée à Lomé : Aridona Bijoux propose des bagues, colliers, bracelets en acier inoxydable 316L waterproof. Livraison rapide au Togo et expédition partout dans le monde."
         />
         <link rel="canonical" href="https://aridona.store/a-propos" />
         <script type="application/ld+json">
@@ -110,7 +110,7 @@ export default function APropos() {
       
           <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl text-stone-900 font-normal tracking-tight leading-[1.1] max-w-4xl">
             L'éclat qui ne vous quitte jamais, <br className="hidden sm:inline" />
-            <span className="italic text-amber-900 font-serif">à Lomé comme partout au Togo.</span>
+            <span className="italic text-amber-900 font-serif">au Togo comme partout dans le monde.</span>
           </h1>
 
           <p className="mt-8 text-stone-600 text-sm sm:text-base md:text-lg max-w-2xl leading-relaxed font-light">
@@ -149,8 +149,8 @@ export default function APropos() {
               <span className="text-[11px] uppercase tracking-wider text-stone-500 font-medium">Risque d'Allergie</span>
             </div>
             <div>
-              <span className="block font-serif text-3xl md:text-4xl font-light text-amber-900">Rapide</span>
-              <span className="text-[11px] uppercase tracking-wider text-stone-500 font-medium">Livraison au Togo</span>
+              <span className="block font-serif text-3xl md:text-4xl font-light text-amber-900">Partout</span>
+              <span className="text-[11px] uppercase tracking-wider text-stone-500 font-medium">Togo &amp; International</span>
             </div>
           </div>
         </section>
@@ -229,7 +229,7 @@ export default function APropos() {
               </div>
               <h3 className="font-serif text-lg font-medium text-stone-900">Expédition Rapide</h3>
               <p className="text-xs text-stone-500 leading-relaxed font-light">
-                Livraison rapide à domicile ou au bureau, à Lomé et partout au Togo, avec un suivi personnalisé sur WhatsApp.
+                Livraison rapide au Togo et expédition sécurisée partout dans le monde, avec un suivi personnalisé sur WhatsApp.
               </p>
             </div>
 

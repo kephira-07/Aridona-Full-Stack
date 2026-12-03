@@ -22,7 +22,7 @@ const PasserCommande = () => {
       <div className="mt-6 text-center">
         <Titre text1="FINALISER" text2="SUR WHATSAPP" />
         <p className="mt-2 text-xs sm:text-sm text-stone-500">
-          Aucun formulaire à remplir : envoyez directement votre sélection sur WhatsApp et indiquez-nous simplement votre quartier de livraison.
+          Aucun formulaire à remplir : envoyez directement votre sélection sur WhatsApp et indiquez-nous simplement votre ville ou adresse de livraison.
         </p>
       </div>
 
@@ -44,7 +44,7 @@ const PasserCommande = () => {
 
           <p className="text-xs text-stone-600 bg-white border border-stone-200/80 rounded-xl p-3.5 leading-relaxed text-center">
             <ShieldCheck size={15} className="inline-block text-amber-800 mr-1.5 -mt-0.5" />
-            <strong>Paiement à la livraison ou par Mobile Money</strong> (Flooz / Mixx by Yas) — livraison rapide à Lomé et partout au Togo.
+            <strong>Paiement à la livraison ou par Mobile Money</strong> (Flooz / Mixx by Yas) — livraison rapide au Togo et expédition partout dans le monde.
           </p>
 
           <button

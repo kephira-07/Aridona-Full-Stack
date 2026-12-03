@@ -104,12 +104,12 @@ const StructuredData = () => {
     "@context": "https://schema.org",
     "@type": ["JewelryStore", "OnlineStore"],
     "name": "ARIDONA Bijoux",
-    "alternateName": "Aridona Bijoux Togo - Site de vente de bijoux en ligne à Lomé",
+    "alternateName": "Aridona Bijoux - Maison togolaise de bijoux en ligne, expédition partout",
     "url": "https://aridona.store/",
     "telephone": "+22872656485",
     "currenciesAccepted": "XOF",
     "paymentAccepted": "Cash, Mobile Money (Flooz, Mixx by Yas)",
-    "description": "Site de vente de bijoux en ligne à Lomé et au Togo : acheter bagues, colliers, bracelets, boucles d'oreilles et parures en acier inoxydable 316L waterproof et hypoallergéniques. Livraison rapide à Lomé et partout au Togo.",
+    "description": "Maison togolaise de vente de bijoux en ligne basée à Lomé : bagues, colliers, bracelets, boucles d'oreilles et parures en acier inoxydable 316L waterproof et hypoallergéniques. Livraison rapide au Togo et expédition partout dans le monde.",
     "image": [Heroimg1],
     "address": {
       "@type": "PostalAddress",
@@ -117,8 +117,9 @@ const StructuredData = () => {
       "addressCountry": "TG"
     },
     "areaServed": [
-      { "@type": "City", "name": "Lomé" },
-      { "@type": "Country", "name": "Togo" }
+      { "@type": "Country", "name": "Togo" },
+      { "@type": "Place", "name": "Afrique de l'Ouest" },
+      { "@type": "Place", "name": "International" }
     ],
     "sameAs": [
       "https://www.instagram.com/aridonabijoux/",
@@ -155,7 +156,7 @@ export default function Hero() {
     { id: 6, src: Heroimg6, title: 'Parures & Ensembles Raffinés', alt: "Parures assorties en acier inoxydable haute qualité - ARIDONA Bijoux" },
     { id: 7, src: Heroimg7, title: 'Bagues, Colliers, Bracelets & Boucles', alt: "Gamme complète de bijoux intemporels - ARIDONA Bijoux" },
     { id: 8, src: Heroimg8, title: 'Finitions Précieuses & Tendance', alt: "Détails raffinés et finitions soignées - ARIDONA Bijoux" },
-    { id: 9, src: Heroimg9, title: 'Livraison Rapide à Lomé & au Togo', alt: "Service de livraison express à Lomé et partout au Togo - ARIDONA Bijoux" },
+    { id: 9, src: Heroimg9, title: 'Livraison au Togo & Expédition Partout', alt: "Livraison rapide au Togo et expédition internationale partout dans le monde - ARIDONA Bijoux" },
     { id: 10, src: Heroimg10, title: 'Des Créations Qui Ne Ternissent Jamais', alt: "Bijoux durables qui conservent tout leur éclat - ARIDONA Bijoux" },
     { id: 11, src: Heroimg12, title: "L'Élégance Qui Vous Accompagne Partout", alt: "Bijoux indispensables conçus pour le quotidien - ARIDONA Bijoux" }
   ];
@@ -207,12 +208,12 @@ export default function Hero() {
 
             {/* Description enrichie : activité claire pour Google + argumentaire marketing */}
                     <p className="text-stone-200 font-light text-xs lg:text-sm max-w-lg mb-6 leading-relaxed">
-                      Douche, mer, piscine, transpiration : la vie ne s'arrête pas pour un bijou. Nos bijoux en <strong className="text-amber-300 font-medium">acier inoxydable 316L</strong> — bagues, colliers, bracelets, boucles d'oreilles et parures — sont <strong className="text-amber-300 font-medium">waterproof et sans nickel</strong>, et gardent leur éclat des années sans jamais noircir votre peau. Commandez en quelques clics : <strong className="text-amber-300 font-medium">livraison rapide, à Lomé et partout au Togo</strong>.
+                      Douche, mer, piscine, transpiration : la vie ne s'arrête pas pour un bijou. Nos bijoux en <strong className="text-amber-300 font-medium">acier inoxydable 316L</strong> — bagues, colliers, bracelets, boucles d'oreilles et parures — sont <strong className="text-amber-300 font-medium">waterproof et sans nickel</strong>, et gardent leur éclat des années sans jamais noircir votre peau. Basée à Lomé (Togo), notre boutique assure une <strong className="text-amber-300 font-medium">livraison rapide au Togo et une expédition partout dans le monde</strong>.
                     </p>
               
               <Link 
                 to="/collection" 
-                aria-label="Visiter la boutique de bijoux en acier inoxydable ARIDONA à Lomé"
+                aria-label="Visiter la boutique de bijoux en acier inoxydable ARIDONA"
                 title="Découvrir la collection de bijoux ARIDONA"
                 className="relative group/btn inline-block transform transition-all duration-300 hover:scale-102 active:scale-98"
               >
@@ -298,12 +299,12 @@ export default function Hero() {
 
             {/* Description enrichie mobile : activité claire pour Google + argumentaire marketing */}
             <p className="text-stone-200 font-light text-[11px] max-w-xs mb-4 leading-relaxed">
-              Waterproof, sans nickel, un éclat qui dure : nos bijoux en <strong>acier inoxydable 316L</strong> vous suivent partout, sans jamais noircir. <strong>Livraison rapide, à Lomé et partout au Togo.</strong>
+              Waterproof, sans nickel, un éclat qui dure : nos bijoux en <strong>acier inoxydable 316L</strong> vous suivent partout, sans jamais noircir. <strong>Basée au Togo — expédition partout dans le monde.</strong>
             </p>
             
             <Link 
               to="/collection" 
-              aria-label="Visiter la boutique de bijoux en acier inoxydable ARIDONA à Lomé"
+              aria-label="Visiter la boutique de bijoux en acier inoxydable ARIDONA"
               title="Découvrir la collection de bijoux ARIDONA"
               className="relative w-full max-w-xs group active:scale-95 transform transition-transform"
             >

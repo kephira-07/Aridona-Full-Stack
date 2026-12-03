@@ -62,7 +62,7 @@ export default function PacksSection() {
             <Titre text1="Découvrez" text2="Nos Packs" />
             
             <p id="packs-title" className="max-w-xl text-sm leading-relaxed text-stone-600 font-light">
-              Des parures de bijoux harmonieuses réunies dans une seule offre à prix d'exception. Le raffinement à porter ou à offrir à Lomé et partout au Togo.
+              Des parures de bijoux harmonieuses réunies dans une seule offre à prix d'exception. Le raffinement à porter ou à offrir, livré au Togo et expédié partout dans le monde.
             </p>
           </div>
 

@@ -37,7 +37,7 @@ export default function Packs() {
     <div className="relative min-h-screen bg-[#FBF9F5] overflow-hidden">
       <Helmet>
         <title>Packs de Bijoux | Aridona Bijoux</title>
-        <meta name="description" content="Nos packs assemblent plusieurs bijoux en acier inoxydable 316L à prix plus doux : le cadeau tout trouvé ou la silhouette complète en un geste. Livrés à Lomé et partout au Togo." />
+        <meta name="description" content="Nos packs assemblent plusieurs bijoux en acier inoxydable 316L à prix plus doux : le cadeau tout trouvé ou la silhouette complète en un geste. Livrés au Togo et expédiés partout dans le monde." />
         <link rel="canonical" href="https://aridona.store/packs" />
         <meta property="og:title" content="Packs de Bijoux | Aridona Bijoux" />
         <meta property="og:description" content="Le cadeau tout trouvé, ou la silhouette complète en un seul geste — nos packs de bijoux en acier inoxydable à prix plus doux." />
@@ -65,7 +65,7 @@ export default function Packs() {
             <Titre text1="Découvrez" text2="Nos Packs" />
             
             <p id="packs-title" className="max-w-xl text-sm leading-relaxed text-stone-600 font-light">
-              Plusieurs bijoux assortis réunis dans une offre avantageuse : des idées cadeaux prêtes à offrir, livrées à Lomé et partout au Togo.
+              Plusieurs bijoux assortis réunis dans une offre avantageuse : des idées cadeaux prêtes à offrir, livrées au Togo et expédiées partout dans le monde.
             </p>
           </div>
 
